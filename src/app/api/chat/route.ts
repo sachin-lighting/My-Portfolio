@@ -60,7 +60,7 @@ export async function POST(req: Request) {
     };
 
     const result = streamText({
-      model: mistral('mistral-large-latest'),
+      model: mistral('ministral-14b-2512'),
       messages: chatMessages,
       toolCallStreaming: true,
       tools,
