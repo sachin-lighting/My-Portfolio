@@ -60,7 +60,7 @@ export async function POST(req: Request) {
     };
 
     const result = streamText({
-      model: mistral('deepseek-v4-1-flash-1017'),
+      model: mistral('mistral-small-latest'),
       messages: chatMessages,
       toolCallStreaming: true,
       tools,
